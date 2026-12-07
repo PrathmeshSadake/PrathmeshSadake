@@ -18,13 +18,13 @@ I am a **Lead Software Engineer** at **Build Fast with AI**. I joined the foundi
 
 ### Tools I use
 - **AI:** Claude, OpenAI, Gemini, MCP, Vector Database
-- **Languages:** Python, Java, TypeScript, JavaScript
-- **Backend:** Spring Boot, Node.js, Kafka, Redis, PostgreSQL, Neo4j
+- **Languages:** Go, Python, Java, TypeScript, JavaScript
+- **Backend:** Node.js, Spring Boot, Kafka, Redis, PostgreSQL, Neo4j
 - **Frontend:** Next.js, React
 - **Cloud:** AWS, Azure, Docker, Kubernetes
 
 ### GitHub stats
-<p><img src="https://streak-stats.demolab.com?user=prathmeshsadake&hide_border=true" alt="GitHub streak and total contributions" /></p>
+<p><img src="https://streak-stats.demolab.com?user=prathmeshsadake&hide_current_streak=true" alt="GitHub streak and total contributions" /></p>
 
 ### Contact
 You can reach me on [LinkedIn](https://linkedin.com/in/prathmeshsadake) or see my work on my [website](https://prathmeshsadake.me).
